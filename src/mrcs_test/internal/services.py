@@ -34,6 +34,7 @@ class Services(object):
     """
 
     __BACKEND_COMMANDS = [
+        ['mrcs_control_alert_service', '--verbose', '--clean', '--drain', '--run'],
         ['mrcs_control_clock_service', '--verbose', '--drain', '--subscribe'],
         ['mrcs_control_cron_service', '--verbose', '--clean', '--drain', '--run-save'],
         ['mrcs_control_crontab_service', '--verbose', '--drain', '--subscribe'],
@@ -44,6 +45,7 @@ class Services(object):
     ]
 
     __BACKEND_POPULATE_COMMANDS = [
+        ['mrcs_control_alert_service', '--verbose', '--clean', '--drain', '--run'],
         ['mrcs_control_clock_service', '--verbose', '--drain', '--subscribe'],
         ['mrcs_control_cron_service', '--verbose', '--clean', '--drain', '--run-save'],
         ['mrcs_control_crontab_service', '--verbose', '--drain', '--subscribe'],
