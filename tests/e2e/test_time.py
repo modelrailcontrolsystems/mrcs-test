@@ -14,13 +14,14 @@ import unittest
 
 from mrcs_core.data.iso_datetime import ISODatetime
 from mrcs_core.equipment.equipment_enums import CLK
+from mrcs_core.test_support.mrcs_test_case import MRCSTestCase
 from mrcs_test.internal.cli import CLI
 from mrcs_test.internal.services import Services
 
 
 # --------------------------------------------------------------------------------------------------------------------
 
-class TestCLI(unittest.TestCase):
+class TestCLI(MRCSTestCase):
     """
     classdocs
     """
