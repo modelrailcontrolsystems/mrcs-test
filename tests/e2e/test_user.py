@@ -13,13 +13,14 @@ import time
 import unittest
 
 from mrcs_core.admin.user.user import User
+from mrcs_core.test_support.mrcs_test_case import MRCSTestCase
 from mrcs_test.internal.cli import CLI
 from mrcs_test.internal.services import Services
 
 
 # --------------------------------------------------------------------------------------------------------------------
 
-class TestCLI(unittest.TestCase):
+class TestCLI(MRCSTestCase):
     """
     classdocs
     """
